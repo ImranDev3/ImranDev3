@@ -2,7 +2,7 @@
 
 # Hi, I'm Imran Hossain 👋
 
-### Funded Trader · Financial & Market Analyst · Building Free Open-Source Trading Tools
+### Funded Trader · Financial & Market Analyst · Web Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=1849CC&center=true&vCenter=true&width=560&lines=Funded+trader+%E2%80%94+forex%2C+commodities%2C+stocks+%26+perpetuals;Building+free+tools+for+traders;Open-source+fintech+projects" alt="Typing SVG" />
 
