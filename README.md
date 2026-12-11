@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm MD. Imran Hossain 👋
+# Hi, I'm Imran Hossain 👋
 
-### Funded Trader · Web Developer · Building Free Open-Source Tools for Traders
+### Funded Trader · Financial & Market Analyst · Building Free Open-Source Trading Tools
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=1849CC&center=true&vCenter=true&width=560&lines=Funded+trader+%E2%80%94+forex%2C+commodities%2C+stocks+%26+perpetuals;Building+free+tools+for+traders;Open-source+fintech+projects" alt="Typing SVG" />
 
@@ -17,6 +17,7 @@
 ## 👨‍💻 About Me
 
 - 🏆 **Funded Trader** — I trade **forex, commodities (gold & silver), the stock market and perpetual contracts**, not just one market
+- 📊 Financial & market analyst — I study markets, macro and price action across forex, commodities, stocks and perpetuals
 - 💻 Web developer focused on clean, responsive, professional UI — I build the tools I wish existed
 - 🌍 Passionate about **free, open-source trading technology** for everyone
 - 🔭 Currently building **[EdgeJournal](https://github.com/ImranDev3/EdgeJournal)** — a free alternative to paid trading journals
