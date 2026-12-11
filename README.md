@@ -2,9 +2,9 @@
 
 # Hi, I'm MD. Imran Hossain 👋
 
-### Web Developer · Forex Trader · Building Free Open-Source Tools for Traders
+### Funded Trader · Web Developer · Building Free Open-Source Tools for Traders
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=1849CC&center=true&vCenter=true&width=560&lines=Building+free+tools+for+traders;Web+developer+%26+forex+trader;Open-source+fintech+projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=1849CC&center=true&vCenter=true&width=560&lines=Funded+trader+%E2%80%94+forex%2C+commodities%2C+stocks+%26+perpetuals;Building+free+tools+for+traders;Open-source+fintech+projects" alt="Typing SVG" />
 
 [![X](https://img.shields.io/badge/X-%40Imranfxts-1849CC?style=flat-square&logo=x&logoColor=white)](https://x.com/Imranfxts)
 [![GitHub](https://img.shields.io/badge/GitHub-ImranDev3-1849CC?style=flat-square&logo=github&logoColor=white)](https://github.com/ImranDev3)
@@ -16,9 +16,8 @@
 
 ## 👨‍💻 About Me
 
-- 💻 Web developer focused on clean, fast, professional interfaces
-- 💻 Web developer focused on clean, responsive, professional UI
-- 📈 Forex & gold trader — I build the tools I wish existed
+- 🏆 **Funded Trader** — I trade **forex, commodities (gold & silver), the stock market and perpetual contracts**, not just one market
+- 💻 Web developer focused on clean, responsive, professional UI — I build the tools I wish existed
 - 🌍 Passionate about **free, open-source trading technology** for everyone
 - 🔭 Currently building **[EdgeJournal](https://github.com/ImranDev3/EdgeJournal)** — a free alternative to paid trading journals
 
