@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 CSE student at **Uttara University** — final semester
+- 💻 Web developer focused on clean, fast, professional interfaces
 - 💻 Web developer focused on clean, responsive, professional UI
 - 📈 Forex & gold trader — I build the tools I wish existed
 - 🌍 Passionate about **free, open-source trading technology** for everyone
