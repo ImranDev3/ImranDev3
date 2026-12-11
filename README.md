@@ -1,175 +1,51 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:06b6d4,100:0d1117&height=190&section=header&text=Imran%20Hossain&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Dev%20%C2%B7%20AI%20Engineer%20%C2%B7%20Funded%20Trader&descAlignY=58&descSize=17" width="100%"/>
+# Hi, I'm MD. Imran Hossain 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&width=740&lines=34+Public+Repos+%7C+AI+Tools+%26+Trading+Systems;Chrome+Extensions+%7C+SaaS+Platforms;XAU%2FUSD+%7C+ICT+%7C+SMC+%7C+CRT+%7C+MSNR;From+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG"/>
+### Web Developer · Forex Trader · Building Free Open-Source Tools for Traders
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=1849CC&center=true&vCenter=true&width=560&lines=Building+free+tools+for+traders;Web+developer+%26+forex+trader;Open-source+fintech+projects" alt="Typing SVG" />
 
-<a href="https://github.com/ImranDev3"><img src="https://komarev.com/ghpvc/?username=ImranDev3&style=for-the-badge&color=06b6d4&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile Views"/></a>
-<a href="https://github.com/ImranDev3?tab=followers"><img src="https://img.shields.io/github/followers/ImranDev3?style=for-the-badge&color=06b6d4&labelColor=0d1117&logo=github&label=FOLLOWERS" alt="Followers"/></a>
-<a href="https://github.com/ImranDev3?tab=repositories"><img src="https://img.shields.io/github/stars/ImranDev3?style=for-the-badge&color=d4af37&labelColor=0d1117&logo=github&label=TOTAL+STARS" alt="Total Stars"/></a>
-<img src="https://img.shields.io/badge/PUBLIC_REPOS-34-06b6d4?style=for-the-badge&labelColor=0d1117" alt="34 repos"/>
+[![X](https://img.shields.io/badge/X-%40Imranfxts-1849CC?style=flat-square&logo=x&logoColor=white)](https://x.com/Imranfxts)
+[![GitHub](https://img.shields.io/badge/GitHub-ImranDev3-1849CC?style=flat-square&logo=github&logoColor=white)](https://github.com/ImranDev3)
+[![Profile Views](https://komarev.com/ghpvc/?username=ImranDev3&color=1849CC&style=flat-square&label=Profile+Views)](https://github.com/ImranDev3)
 
 </div>
 
 ---
 
-## ⚡ About
+## 👨‍💻 About Me
 
-```yaml
-name      : Imran Hossain
-handle    : @ImranDev3
-location  : Dhaka, Bangladesh 🇧🇩
-role      : [Full Stack Developer, AI Engineer, Funded Forex & Crypto Trader]
-focus     : [AI SaaS Platforms, Trading Systems, Chrome Extensions, Open Source Tools]
-markets   : [XAU/USD, BTC/USDT, EUR/USD, Polymarket]
-strategies: [ICT, SMC, CRT, MSNR, Alchemist]
-prop_firm : [Maven Trading, DirectFundedTrader]
-portfolio : https://imran-fx.netlify.app
-motto     : Precise code. Precise entries. No noise.
-```
-
-Self-taught developer shipping **production-grade tools** — from AI-powered SaaS platforms to algorithmic trading systems. Currently trading **XAU/USD** with ICT/SMC methodology and funding accounts with Maven Trading & DirectFundedTrader.
+- 🎓 CSE student at **Uttara University** — final semester
+- 💻 Web developer focused on clean, responsive, professional UI
+- 📈 Forex & gold trader — I build the tools I wish existed
+- 🌍 Passionate about **free, open-source trading technology** for everyone
+- 🔭 Currently building **[EdgeJournal](https://github.com/ImranDev3/EdgeJournal)** — a free alternative to paid trading journals
 
 ---
 
-## 🏆 Spotlight — Latest Drops
+## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 📓 [EdgeJournal](https://github.com/ImranDev3/EdgeJournal) — Open-Source Trading Journal
+> A free, professional trading journal with the features paid journals charge $20–$59/month for.
 
-### 🎨 [TradingView Themes](https://github.com/ImranDev3/tradingview-themes)
+- 📊 Dashboard, trading calendar, gallery, analytics & history-based reports
+- ☁️ **Google Sheets auto-database** — connect your account, your data syncs automatically to your own sheet
+- 📰 Live forex news ticker + economic calendar with high-impact alerts
+- 🔌 MetaTrader 4/5 statement import + CSV import (Binance, Bybit, prop firms)
+- 🎯 Prop firm rule tracker, tilt meter, mistake analysis, Monte Carlo simulator
+- 🔒 No servers, no sign-up — your data stays in your account
 
-**100 hand-crafted pro TradingView chart color themes** — one-click color copy. Dark, Light, Minimal, Vibrant, Retro, ICT/SMC, Legends, Social & ChartThemes. Candles, grid, FVG/CRT + Long/Short tool colors.
+**[▶ Live Demo](https://imrandev3.github.io/EdgeJournal/)** · **[📦 Repository](https://github.com/ImranDev3/EdgeJournal)**
 
-`HTML` `TradingView` `100 Themes` `Favorites`
+### 💰 Finance Tracker — Personal Money Manager
+> A clean income & expense tracker with charts, savings goals and transaction history.
 
-🔗 **Live:** [tradingviewthemes.netlify.app](https://tradingviewthemes.netlify.app)
+- 📈 Animated balance graph, bar & donut charts (Canvas API)
+- 💾 LocalStorage persistence — works fully in the browser
+- 🎨 Luxury responsive UI, no frameworks, single-file app
 
-</td>
-<td width="50%" valign="top">
-
-### 📧 [DotMail Generator](https://github.com/ImranDev3/dotmail-generator)
-
-**Unlimited Gmail dot-trick email variants** from one address — one click to copy with sound. Every possible dot combination, mac-style glass UI, marks persist across refreshes.
-
-`HTML` `Gmail` `macOS-UI` `Zero-Backend`
-
-</td>
-</tr>
-</table>
-
----
-
-## 🥇 Flagship
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### [ZeroCostAI](https://github.com/ImranDev3/ZeroCostAI-)
-
-Free AI coding assistant CLI — 9 providers from one manifest. No backend.
-
-`TypeScript` `CLI`
-
-</td>
-<td width="33%" valign="top">
-
-### [Verdanta AI Hub](https://github.com/ImranDev3/verdanta-ai-hub)
-
-AI membership SaaS — React app, admin dashboard, MV3 Chrome extension. BYOK.
-
-`React` `MV3` `SaaS`
-
-</td>
-<td width="33%" valign="top">
-
-### [Open Download Manager](https://github.com/ImranDev3/open-download-manager)
-
-Blazing-fast multi-platform downloader — Electron + React + C++ core.
-
-`Electron` `C++` `Cross-Platform`
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-
-### [Hyper Captcha Solver](https://github.com/ImranDev3/hyper-captcha-solver)
-
-Self-contained MV3 extension — solves Text, reCAPTCHA Audio, hCaptcha with in-browser OCR.
-
-`Chrome-Ext` `MV3` `OCR`
-
-</td>
-<td width="33%" valign="top">
-
-### [2FA Authenticator](https://github.com/ImranDev3/2fa-Authenticator-)
-
-Client-side TOTP — MetaMask, Bitcoin, WebAuthn, encrypted backup. Argon2id + AES-256-GCM.
-
-`PWA` `TOTP` `Security`
-
-</td>
-<td width="33%" valign="top">
-
-### [RiskMaster Platinum](https://github.com/ImranDev3/risk-master-analytics)
-
-Institutional-grade risk suite — multi-target R:R, equity simulator, correlation matrix.
-
-`JavaScript` `Monte-Carlo`
-
-</td>
-</tr>
-</table>
-
----
-
-## 📦 The Catalog — 34 Repos
-
-### 📈 Trading & Finance
-
-| Project | What it does | Stack |
-|---|---|---|
-| [🥇 **Gild AI Terminal**](https://github.com/ImranDev3/Gild-AI-Terminal) | Automated XAU/USD trading system — signals, risk mgmt, AI execution | `Python` `SMC` |
-| [⚙️ **WMS Engine**](https://github.com/ImranDev3/wms-engine) | Rule-based strategy engine — HTF bias, CRT sweeps, MSS, OB + backtester | `Python` `ICT` |
-| [📈 **Bybit Trading Bot**](https://github.com/ImranDev3/bybit-trading-bot) | Multi-strategy crypto bot with real-time alerts | `Python` `Bybit` |
-| [🔔 **Trade Alert Bot**](https://github.com/ImranDev3/trade-alert-bot) | Telegram price alerts — real-time Binance notifications | `Python` `Telegram` |
-| [📊 **Trading Journal**](https://github.com/ImranDev3/tradingjournal) | Trade tracker with live charts & win-rate analytics | `React` `Vite` |
-| [📡 **Market Pulse Analytics**](https://github.com/ImranDev3/market-pulse-analytics) | Real-time market dashboard — charts, signals, insights | `React` `Vite` |
-| [📒 **Trading Journal v1**](https://github.com/ImranDev3/trading-journal) | Pure HTML/JS trade log — MSNR, Alchemist, CRT setups | `HTML` `localStorage` |
-| [💹 **imranFX**](https://github.com/ImranDev3/imranfx) | Funded trader portfolio — XAU/USD SMC, ICT, prop-firm journey | `HTML` `Portfolio` |
-
-### 🤖 AI & Machine Learning
-
-| Project | What it does | Stack |
-|---|---|---|
-| [🤖 **AutoReply Pro**](https://github.com/ImranDev3/fb-auto-reply) | AI auto-reply bot for Messenger & WhatsApp — multi-tenant SaaS, Gemini | `Node.js` `Gemini` |
-| [✨ **Zenova AI Studio**](https://github.com/ImranDev3/ai-content-factory) | Free AI content & poster generator — posts, blogs, T2I | `JavaScript` `Groq` |
-| [🧠 **AgentMemory Skill**](https://github.com/ImranDev3/agentmemory-opencode-skill) | Persistent memory layer for AI coding agents | `TypeScript` `OpenCode` |
-| [📝 **ContentGPT**](https://github.com/ImranDev3/ContentGPT) | AI content generation experiments | `TypeScript` |
-
-### 🛒 Web Apps, SaaS & Tools
-
-| Project | What it does | Stack |
-|---|---|---|
-| [🛒 **Digital SubDesk**](https://github.com/ImranDev3/digiprime) | Digital product store — admin panel, WhatsApp orders, dark UI | `Node.js` `MongoDB` |
-| [🌈 **AuraStream AI**](https://github.com/ImranDev3/AuraStream) | Open-source music streaming — YouTube backend, zero ads | `React` `Firebase` |
-| [📬 **Blunk Email Manager**](https://github.com/ImranDev3/Blunk-Email-Manager) | Fast bulk email manager — paste, upload, copy, track | `HTML` `Zero-deps` |
-| [🏆 **Temp Mail**](https://github.com/ImranDev3/tempmail) | World's most relaxing temp mail — OTP copy, auto-refresh | `JavaScript` `Privacy` |
-| [✉️ **Dot Email Pro**](https://github.com/ImranDev3/dotmail-pro) | Clean dark dot-style email generator — unlimited .com emails | `HTML` `Dark-UI` |
-| [🌬️ **VapeChamp**](https://github.com/ImranDev3/vapechamp) | Vape e-commerce landing — 18+ verification, conversion design | `HTML` `CSS` |
-
-### ⚙️ Browser & Automation
-
-| Project | What it does | Stack |
-|---|---|---|
-| [🚀 **ChromeMultiBot**](https://github.com/ImranDev3/ChromeMultiBot) | One-click multi-profile Chrome manager, anti-bot | `Python` `Multi-Profile` |
-| [🔍 **FB-AutoFinder AI**](https://github.com/ImranDev3/FB-AutoFinder-AI) | OSINT engine for high-traffic Facebook groups | `React` `OSINT` |
-| [💼 **Dev Portfolio**](https://github.com/ImranDev3/dev-portfolio-) | Personal portfolio — matrix-rain & CRT scanline effects | `HTML` `Vanilla-JS` |
+**[▶ Live Demo](https://financetrackeruu.netlify.app/)**
 
 ---
 
@@ -177,53 +53,41 @@ Institutional-grade risk suite — multi-target R:R, equity simulator, correlati
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d1117)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0d1117)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0d1117)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d1117)
-![Pine Script](https://img.shields.io/badge/Pine_Script-131722?style=for-the-badge&logo=tradingview&logoColor=white&labelColor=0d1117)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0d1117)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white&labelColor=0d1117)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0d1117)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0d1117)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0d1117)
-![TradingView](https://img.shields.io/badge/TradingView-131722?style=for-the-badge&logo=tradingview&logoColor=white&labelColor=0d1117)
+![HTML5](https://img.shields.io/badge/HTML5-1849CC?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1D6FDB?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=for-the-badge&logo=javascript&logoColor=white)
+![Canvas API](https://img.shields.io/badge/Canvas%20API-2F80ED?style=for-the-badge&logo=html5&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Apps%20Script-1D6FDB?style=for-the-badge&logo=google&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1849CC?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-0B2A5B?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-2F80ED?style=for-the-badge&logo=netlify&logoColor=white)
+
+</div>
+
+**Focus areas:** Responsive UI design · Fintech & trading tools · Data visualisation · Browser-based apps (localStorage, PWA-ready)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ImranDev3&show_icons=true&theme=default&title_color=1849CC&icon_color=1849CC&text_color=1F2937&border_color=DADADA&bg_color=FFFFFF&hide_border=false" alt="ImranDev3 GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ImranDev3&layout=compact&title_color=1849CC&text_color=1F2937&border_color=DADADA&bg_color=FFFFFF" alt="Top Languages" height="165" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ImranDev3&theme=default&background=FFFFFF&border=DADADA&ring=1849CC&fire=1849CC&currStreakLabel=1849CC&sideLabels=1F2937&currStreakNum=1F2937&sideNums=1F2937&dates=6B7280" alt="GitHub Streak" />
 
 </div>
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-  <img height="172em" src="https://github-readme-stats-fast.vercel.app/api?username=ImranDev3&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&title_color=06b6d4&icon_color=06b6d4&text_color=c9d1d9&bg_color=0d1117"/>
-  &nbsp;&nbsp;
-  <img height="172em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=ImranDev3&layout=compact&theme=tokyonight&hide_border=true&title_color=06b6d4&text_color=c9d1d9&bg_color=0d1117"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ImranDev3&theme=tokyonight&hide_border=true&background=0d1117&stroke=06b6d4&ring=06b6d4&fire=d4af37&currStreakLabel=06b6d4&sideLabels=06b6d4&dates=8b949e" alt="GitHub Streak"/>
-</div>
-
----
-
-## 🌐 Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-ImranDev3-06b6d4?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/ImranDev3)
-&nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-imran--fx.netlify.app-d4af37?style=for-the-badge&labelColor=0d1117)](https://imran-fx.netlify.app)
-&nbsp;
-[![TradingView Themes](https://img.shields.io/badge/Live-TradingView_Themes-06b6d4?style=for-the-badge&labelColor=0d1117)](https://tradingviewthemes.netlify.app)
+[![X](https://img.shields.io/badge/Follow%20on%20X-%40Imranfxts-1849CC?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Imranfxts)
 
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:0d1117&height=120&section=footer" width="100%"/>
-
-<sub>⭐ From [ImranDev3](https://github.com/ImranDev3) with passion — precise code, precise entries.</sub>
+*Building in public — trading tools, fintech and open source.*
 
 </div>
